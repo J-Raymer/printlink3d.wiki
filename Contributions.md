@@ -14,6 +14,8 @@ example date | example time | example task
 Date | Time Spent | Task
 --- | --- | --- |
 January 31st | 2 hours | Project Setup
+February 1st | 1 hour | UI Mockups
+February 5th | ? hours | React Router and pages setup
 
 ## Dylan
 Date | Time Spent | Task
