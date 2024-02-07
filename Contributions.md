@@ -31,6 +31,7 @@ Date | Time Spent | Task
 --- | --- | --- |
 January 31 | 1 Hour | MVP Meeting
 February 1 | 1 Hour | UI Mockup Sketches
+February 5 & 7 | 1 Hour | Project issue tracking setup
 
 ## Joey
 Date | Time Spent | Task
