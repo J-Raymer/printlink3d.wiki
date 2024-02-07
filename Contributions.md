@@ -23,6 +23,7 @@ Date | Time Spent | Task
 January 31st | 1 hour | MVP Meeting |
 February 1st | 1 hour | UI Mockups |
 February 4th | 1 hour | Started on interview questions and persona creation |
+February 6th | 1 hour | Market Research (Facebook group and printathing.com (competitor?) |
 
 
 ## Matt
