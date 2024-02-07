@@ -1,5 +1,6 @@
 A place for all documentation regarding milestone 1.
 
+# Meeting Notes January 31, 2024
 ## Job Workflow
 Backend: storage bucket for jobs + job status
 
@@ -21,7 +22,6 @@ Firebase
 ### Dev Environment
 Docker
 
-
 ## Backend
 Job ID
 
@@ -36,6 +36,7 @@ Job ID
 
 List of materials gotten from backend
 
+# Interview Questions
 
 ### Interview Primer:
 
@@ -52,8 +53,6 @@ List of materials gotten from backend
 - Why did you buy a 3d printer?
 - Do you feel satisfied with how often you use your 3d printer?
 
-
-
 ## Printee Questions:
 
 #### App / Feature-Set
@@ -64,18 +63,20 @@ List of materials gotten from backend
 
 #### Persona Building
 
+# Meeting Notes 2024-02-07
 
-## Meeting 2024-02-07
-
-Mockups:
-
+### Mockups
 Add more color such as color gradient to nav bar
-Add email field
 
-Cost: Printer sets the price
+Add email field for job creation
 
+### Cost
+Printee sets the price
+
+### Market research
 Competitor: https://printathing.com/
 
+### Other
 For the MVP, share emails
 
 Continue using Firebase
