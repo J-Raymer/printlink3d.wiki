@@ -59,9 +59,35 @@ List of materials gotten from backend
 #### App / Feature-Set
 - Do you remember the last object you wish you could have printed?
 - If you didn't print it, what stopped you from getting it printed?
-- If you did, what steps did you take to aquire it?
+- If you did, what steps did you take to acquire it?
 - What frustrated you about the above process?
 
 #### Persona Building
+
+
+## Meeting 2024-02-07
+
+Mockups:
+
+Add more color such as color gradient to nav bar
+Add email field
+
+Cost: Printer sets the price
+
+Competitor: https://printathing.com/
+
+For the MVP, share emails
+
+Continue using Firebase
+
+Remove the API repo and combine with main repo
+
+For github process, create a branch for each issue and submit a PR
+
+We should separate issues into React components
+
+
+
+
 
 
