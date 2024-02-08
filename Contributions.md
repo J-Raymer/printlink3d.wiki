@@ -4,7 +4,7 @@ Date | Time Spent | Task
 January 31 | 1 hour | MVP Meeting Notes
 February 1 | 1 hour | UI Mockup Sketches
 February 5 | 3.5 hours | Figma Mockups
-February 7 | 0.5 hour | Meeting notes + license selection
+February 7 | 1 hour | Meeting notes + license selection + readme update
 
 ## Daniel
 Date | Time Spent | Task
