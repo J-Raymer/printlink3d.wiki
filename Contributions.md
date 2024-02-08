@@ -16,7 +16,9 @@ Date | Time Spent | Task
 --- | --- | --- |
 January 31st | 2 hours | Project Setup
 February 1st | 1 hour | UI Mockups
-February 5th | ? hours | React Router and pages setup
+February 5th | 2 hours | React Router and pages setup
+February 6th | 1 hours | React Router and pages setup + Issue creation and planning
+February 7th | 1 hours | Planning and Progress Meeting
 
 ## Dylan
 Date | Time Spent | Task
