@@ -29,8 +29,8 @@ February 1st | 1 hour | UI Mockups |
 February 4th | 1 hour | Started on interview questions and persona creation |
 February 6th | 1 hour | Market Research (Facebook group and printathing.com (possible competitor?)) |
 February 7th | 1 hour | Planning and Progress Meeting |
-February 8th | 1.5 hours | Finished interview questions and Conducted interviews
-February 9th | 1 hour | Working on Personas (about halfway done)
+February 8th | 1.5 hours | Finished interview questions and Conducted interviews |
+February 9th | 2 hours | Working on Personas |
 
 
 ## Matt
