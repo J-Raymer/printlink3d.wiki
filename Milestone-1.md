@@ -52,6 +52,8 @@ List of materials gotten from backend
 #### Persona Building
 - Why did you buy a 3d printer?
 - Do you feel satisfied with how often you use your 3d printer?
+- What other hobbies do you have that your 3d printer helps with?
+- What’s your job / school major?
 
 ## Printee Questions:
 
@@ -62,6 +64,10 @@ List of materials gotten from backend
 - What frustrated you about the above process?
 
 #### Persona Building
+- What hobbies do you have that having 3d prints could assist with?
+- Have you ever had something break in such a way that having a 3d print could fix it?
+- What’s your job / school major?
+
 
 # Meeting Notes 2024-02-07
 
