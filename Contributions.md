@@ -5,7 +5,8 @@ January 31 | 1 hour | MVP Meeting Notes
 February 1 | 1 hour | UI Mockup Sketches
 February 5 | 3.5 hours | Figma Mockups
 February 7 | 1 hour | Meeting notes + license selection + readme update
-February 8th | 0.5 hours | Figma coloring
+February 8 | 0.5 hours | Figma coloring
+February 11 | 2 hours | Create home page
 
 ## Daniel
 Date | Time Spent | Task
