@@ -44,4 +44,4 @@ February 5 & 7 | 1 Hour | Project issue tracking setup
 ## Joey
 Date | Time Spent | Task
 --- | --- | --- |
-example date | example time | example task
+February 12th | 4 hours | Learn tech stack + progress on print job page + github
