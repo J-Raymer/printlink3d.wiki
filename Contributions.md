@@ -7,6 +7,7 @@ February 5 | 3.5 hours | Figma Mockups
 February 7 | 1 hour | Meeting notes + license selection + readme update
 February 8 | 0.5 hours | Figma coloring
 February 11 | 2 hours | Create home page
+February 12 | 1 hours | Create file upload page
 
 ## Daniel
 Date | Time Spent | Task
