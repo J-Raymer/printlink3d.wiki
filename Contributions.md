@@ -19,9 +19,11 @@ Date | Time Spent | Task
 --- | --- | --- |
 January 31st | 2 hours | Project Setup
 February 1st | 1 hour | UI Mockups
+February 3th | 1 hours | Learning about firebase
 February 5th | 2 hours | React Router and pages setup
 February 6th | 1 hours | React Router and pages setup + Issue creation and planning
 February 7th | 1 hours | Planning and Progress Meeting
+February 8th | 4 hours | Work on React app - created multi stage form
 
 ## Dylan
 Date | Time Spent | Task
