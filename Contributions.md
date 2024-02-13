@@ -44,4 +44,10 @@ February 5 & 7 | 1 Hour | Project issue tracking setup
 ## Joey
 Date | Time Spent | Task
 --- | --- | --- |
+Jan 24 | 2 Hours | Initial meeting w/ Dylan + Matt
+Jan 24 | 2 Hours | App + architecture planning 
+Jan 24 | 1.5 Hours | PowerPoint presentation
+Jan 26 | 1 Hours | Set up team communication (Discord)
+Jan 27 | 3 Hours | Project name brainstorm, set up github repos + issue tracking/projects/kanban
+Feb 7 | 1 Hours | Planning and Progress Meeting
 February 12th | 4 hours | Learn tech stack + progress on print job page + github
