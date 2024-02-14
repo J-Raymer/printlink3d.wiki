@@ -8,6 +8,8 @@ February 7 | 1 hour | Meeting notes + license selection + readme update
 February 8 | 0.5 hours | Figma coloring
 February 11 | 2 hours | Create home page
 February 12 | 5.5 hours | Create file upload page
+February 14 | 1 hour | Team sprint review
+February 14 | 2 hours | Fix viewport bug
 
 ## Daniel
 Date | Time Spent | Task
