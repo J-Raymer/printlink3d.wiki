@@ -13,6 +13,14 @@ February 12 | 5.5 hours | Create file upload page
 Date | Time Spent | Task
 --- | --- | --- |
 example date | example time | example task
+January 31st | 1 hour | MVP Meeting |
+February 1st | 30 min | UI Mockup Sketches
+February 5th | 2 hours | Setting up backend
+February 7th | 1 hours | Planning and Progress Meeting
+February 8th | 2 hours | Creating backend - frontend integration
+February 9th | 4 hours | Creating milestone 1 presentation
+February 14th | 1 hour | fixing backend integration
+February 14th | 1 hour | Meeting preparing for presentation
 
 ## James
 Date | Time Spent | Task
@@ -23,7 +31,7 @@ February 3th | 1 hours | Learning about firebase
 February 5th | 2 hours | React Router and pages setup
 February 6th | 1 hours | React Router and pages setup + Issue creation and planning
 February 7th | 1 hours | Planning and Progress Meeting
-February 8th | 4 hours | Work on React app - created multi stage form
+February 8th | 4 hours | Work on React app - created multi-stage form
 
 ## Dylan
 Date | Time Spent | Task
