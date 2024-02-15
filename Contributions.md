@@ -10,6 +10,7 @@ February 11 | 2 hours | Create home page
 February 12 | 5.5 hours | Create file upload page
 February 14 | 1 hour | Team sprint review
 February 14 | 2 hours | Fix viewport bug
+February 15 | 3 hours | Add jobs list page
 
 ## Daniel
 Date | Time Spent | Task
