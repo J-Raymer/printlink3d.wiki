@@ -50,6 +50,7 @@ February 9th | 2 hours | Working on Personas |
 February 14th | 1 hour | Pre-Milestone Meeting |
 February 14th | 1.5 hours | Began Learning tech stack, changed banner |
 February 15th | 2.5 hours | Created Use Case Scenarios |
+February 15th | 2 hours | Prepped Presentation |
 
 
 
