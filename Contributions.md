@@ -46,6 +46,10 @@ February 6th | 1 hour | Market Research (Facebook group and printathing.com (pos
 February 7th | 1 hour | Planning and Progress Meeting |
 February 8th | 1.5 hours | Finished interview questions and Conducted interviews |
 February 9th | 2 hours | Working on Personas |
+February 14th | 1 hour | Pre-Milestone Meeting |
+February 14th | 1 hour | Began Learning tech stack, changed banner |
+
+
 
 
 ## Matt
