@@ -11,7 +11,7 @@ February 12 | 5.5 hours | Create file upload page
 February 14 | 1 hour | Team sprint review
 February 14 | 2 hours | Fix viewport bug
 February 15 | 3 hours | Add jobs list page
-Feburary 15 | 3 hours | Connect frontend to backend
+Feburary 15 | 2 hours | Connect frontend to backend
 
 ## Daniel
 Date | Time Spent | Task
