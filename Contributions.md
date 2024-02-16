@@ -36,6 +36,10 @@ February 5th | 2 hours | React Router and pages setup
 February 6th | 1 hours | React Router and pages setup + Issue creation and planning
 February 7th | 1 hours | Planning and Progress Meeting
 February 8th | 4 hours | Work on React app - created multi-stage form
+February 8th - 15th | 2.5 hours | Code reviews and collaboration
+February 12th | 4 hours | Work on testing and implementing 3d rendering of STL on app
+February 14th | 1 hours | Team meeting
+February 15th | 1 hours | Print job confirmation page
 
 ## Dylan
 Date | Time Spent | Task
