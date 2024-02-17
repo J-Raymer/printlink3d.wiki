@@ -70,6 +70,7 @@ February 5 & 7 | 1 Hour | Project issue tracking setup
 February 7 | 1 Hour | Team meeting
 February 10-14 | 5 Hours | Adding print job config page
 February 14 | 1 Hour | Team meeting
+February 15 | 2 Hours | Tweaks for milestone 1 demo
 
 ## Joey
 Date | Time Spent | Task
