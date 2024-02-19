@@ -1,4 +1,5 @@
 ## Jasper
+
 ### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
@@ -19,6 +20,8 @@ Date | Time Spent | Task
 --- | --- | --- |
 
 ## Daniel
+
+### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
 example date | example time | example task
@@ -36,6 +39,8 @@ Date | Time Spent | Task
 --- | --- | --- |
 
 ## James
+
+### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
 January 31st | 2 hours | Project Setup
@@ -55,6 +60,8 @@ Date | Time Spent | Task
 --- | --- | --- |
 
 ## Dylan
+
+### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
 January 31st | 1 hour | MVP Meeting |
@@ -75,6 +82,8 @@ Date | Time Spent | Task
 --- | --- | --- |
 
 ## Matt
+
+### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
 January 31 | 1 Hour | MVP Meeting
@@ -90,6 +99,8 @@ Date | Time Spent | Task
 --- | --- | --- |
 
 ## Joey
+
+### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
 Jan 24 | 2 Hours | Initial meeting w/ Dylan + Matt
