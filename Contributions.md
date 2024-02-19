@@ -1,4 +1,5 @@
 ## Jasper
+### Milestone 1
 Date | Time Spent | Task
 --- | --- | --- |
 January 31 | 1 hour | MVP Meeting Notes
@@ -13,6 +14,10 @@ February 14 | 2 hours | Fix viewport bug
 February 15 | 3 hours | Add jobs list page
 Feburary 15 | 2 hours | Connect frontend to backend
 
+### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
+
 ## Daniel
 Date | Time Spent | Task
 --- | --- | --- |
@@ -25,6 +30,10 @@ February 8th | 2 hours | Creating backend - frontend integration
 February 9th | 4 hours | Creating milestone 1 presentation
 February 14th | 1 hour | fixing backend integration
 February 14th | 1 hour | Meeting preparing for presentation
+
+### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
 
 ## James
 Date | Time Spent | Task
@@ -40,6 +49,10 @@ February 8th - 15th | 2.5 hours | Code reviews and collaboration
 February 12th | 4 hours | Work on testing and implementing 3d rendering of STL on app
 February 14th | 1 hours | Team meeting
 February 15th | 1 hours | Print job confirmation page
+
+### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
 
 ## Dylan
 Date | Time Spent | Task
@@ -57,9 +70,9 @@ February 15th | 2.5 hours | Created Use Case Scenarios |
 February 15th | 2 hours | Prepped Presentation |
 February 16th | 1 hour | Practicing Presentation with Daniel |
 
-
-
-
+### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
 
 ## Matt
 Date | Time Spent | Task
@@ -72,6 +85,10 @@ February 10-14 | 5 Hours | Adding print job config page
 February 14 | 1 Hour | Team meeting
 February 15 | 2 Hours | Tweaks for milestone 1 demo
 
+### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
+
 ## Joey
 Date | Time Spent | Task
 --- | --- | --- |
@@ -82,3 +99,7 @@ Jan 26 | 1 Hours | Set up team communication (Discord)
 Jan 27 | 3 Hours | Project name brainstorm, set up github repos + issue tracking/projects/kanban
 Feb 7 | 1 Hours | Planning and Progress Meeting
 February 12th | 4 hours | Learn tech stack + progress on print job page + github
+
+### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
