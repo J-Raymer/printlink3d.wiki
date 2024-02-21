@@ -19,7 +19,7 @@ Feburary 15 | 2 hours | Connect frontend to backend
 Date | Time Spent | Task
 --- | --- | --- |
 February 18 | 2 hours | Figma design
-February 19 | 2 hours | Home Page
+February 19 | 3 hours | Home Page
 February 20 | 1 hour | Milestone 2 meeting
 
 ## Daniel
