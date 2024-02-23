@@ -21,6 +21,7 @@ Date | Time Spent | Task
 February 18 | 3 hours | Figma design
 February 19 | 3 hours | Home Page
 February 20 | 1 hour | Milestone 2 meeting
+February 22 | 2 hours | Home page responsiveness
 
 ## Daniel
 
