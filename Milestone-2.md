@@ -49,9 +49,9 @@ Customers and Printers will use the same website, but with different options on 
 
 ### Milestone 2 features discussion
 - Designs & designers page
-	-> Create how to page with links for users looking to print something, but not knowing how to find or create a STL file
-	-> This is important based on mentor feedback from milestone 1 presentation
-	-> Add designer persona to road map to indicate that we are considering the use case
+	- Create how to page with links for users looking to print something, but not knowing how to find or create a STL file
+	- This is important based on mentor feedback from milestone 1 presentation
+	- Add designer persona to road map to indicate that we are considering the use case
 	
 - Google maps api
 	- Dylan researching integration
