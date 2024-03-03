@@ -86,6 +86,9 @@ February 16th | 1 hour | Practicing Presentation with Daniel |
 ### Milestone 2
 Date | Time Spent | Task
 --- | --- | --- |
+February 26 | 4 hours | Learning our stack implementation, react, etc
+February 28 | 1 hour | Weekly meeting
+February 29 | 2 hour | setting up google API & Billing, researching react maps libraries
 
 ## Matt
 
