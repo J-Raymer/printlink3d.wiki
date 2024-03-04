@@ -63,7 +63,10 @@ February 15th | 1 hours | Print job confirmation page
 
 ### Milestone 2
 Date | Time Spent | Task
---- | --- | --- |
+February 28th | 1 hour | Weekly meeting
+February 28-Mar 1 | 8 hours | 3D Renderer implementation and testing
+Mar 2nd | 1.5 hours | Graphical bug fixes
+Mar 3rd | 2 hours | UI Redesign Mockups
 
 ## Dylan
 
