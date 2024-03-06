@@ -94,6 +94,8 @@ Date | Time Spent | Task
 February 26 | 4 hours | Learning our stack implementation, react, etc
 February 28 | 1 hour | Weekly meeting
 February 29 | 2 hour | setting up google API & Billing, researching react maps libraries
+March 3 | 2 hours | Started implementing map API and troubleshooting .env hidden API keys
+
 
 ## Matt
 
