@@ -69,6 +69,10 @@ February 28th | 1 hour | Weekly meeting
 February 28th - Mar 1st | 8 hours | 3D Renderer implementation and testing
 Mar 2nd | 1.5 hours | Graphical bug fixes
 Mar 3rd | 2 hours | UI Redesign Mockups
+Mar 4th | 7 hours | Full UI Overhaul
+Mar 4th | 3 hours | UI Polishing, Implementing features
+Mar 6th | 1 hours | Team Meeting
+Mar 6th | 3.5 hours | Fixing bugs for demo, doing code review, fixing merge conflicts
 
 ## Dylan
 
