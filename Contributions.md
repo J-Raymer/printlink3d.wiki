@@ -97,9 +97,12 @@ Date | Time Spent | Task
 --- | --- | --- |
 February 26 | 4 hours | Learning our stack implementation, react, etc
 February 28 | 1 hour | Weekly meeting
-February 29 | 2 hour | setting up google API & Billing, researching react maps libraries
-March 3 | 2 hours | Started implementing map API and troubleshooting .env hidden API keys
-
+February 29 | 2 hours | setting up google API & Billing, researching react maps libraries
+March 3 | 2 hours | Started implementing map API and troubleshooting .env hidden API keys (dotenv library, ended up not using it)
+March 4 | 2 hours | Implemented a map into the page and placed a marker
+March 5 | 2.5 hours | Researching and implementing an autocompleting search bar
+March 6 | 1 hour | Weekly Meeting discussing last changes before milestone 2
+March 6 | 5 hours | Debugging and more debugging, then linking search result to map changes, then adding a field for entering the radius of travel
 
 ## Matt
 
