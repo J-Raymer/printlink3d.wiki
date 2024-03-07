@@ -25,6 +25,7 @@ February 22 | 2 hours | Home page responsiveness
 February 26 | 1 hours | Browse page development
 February 29th | 1 hour | Code Review + Profile page development
 March 5th | 2 hours | Code Review + Browse page development
+March 6th | 1 hour | Job Confirmation page
 
 ## Daniel
 
