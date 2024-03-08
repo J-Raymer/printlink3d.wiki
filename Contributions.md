@@ -41,10 +41,22 @@ February 8th | 2 hours | Creating backend - frontend integration
 February 9th | 4 hours | Creating milestone 1 presentation
 February 14th | 1 hour | fixing backend integration
 February 14th | 1 hour | Meeting preparing for presentation
+February 15th | 2 hours | Prepped Presentation |
+February 16th | 1 hour | Practicing Presentation with Dylan
 
 ### Milestone 2
 Date | Time Spent | Task
 --- | --- | --- |
+February 26th | 1 Hour | Redesign meeting
+February 26th | 1 Hour | Mockup creation
+February 28th | 1 Hour | Weekly meeting
+February 29th | 1 Hour | Presentation Feedback
+March 1st | 3 Hours | Creating Presentation
+March 1st | 1 Hour | Finding potential clients
+March 3rd | 1 Hour | Fixing STL bug
+March 6th | 1 Hours | Team Meeting
+March 7th | 3 Hours | Client Feedback
+March 7th | 3 Hours | Finishing Presentation
 
 ## James
 
