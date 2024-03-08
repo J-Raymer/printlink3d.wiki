@@ -121,6 +121,19 @@ February 15 | 2 Hours | Tweaks for milestone 1 demo
 ### Milestone 2
 Date | Time Spent | Task
 --- | --- | --- |
+February 26 | 1 Hour | PR review
+February 26 | 1 Hour | Redesign meeting
+February 26 | 1 Hour | Mockup creation
+February 27 | 5.5 Hours | Create Jobs Simplification from mentor feedback
+February 28 | 1 Hour | Team meeting
+February 28 | 6.5 Hours | Create Jobs Simplification from mentor feedback
+February 29 | 2 Hours | PR review & styling 
+March 3 | 7 Hours | Create Orders/Jobs page for customer & printer communication
+March 4 | 1 Hour | Team meeting
+March 4 | 5 Hours | Create Orders/Jobs page for customer & printer communication
+March 4 | 3 Hours | Create model snapshot for job card
+March 5 | 1 Hour | Update live site
+March 5 | 2 Hours | Create model snapshot for job card
 
 ## Joey
 
