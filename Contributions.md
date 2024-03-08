@@ -54,7 +54,8 @@ February 29th | 1 Hour | Presentation Feedback
 March 1st | 3 Hours | Creating Presentation
 March 1st | 1 Hour | Finding potential clients
 March 3rd | 1 Hour | Fixing STL bug
-March 6th | 1 Hours | Team Meeting
+March 5th | 2 Hours | Product Page
+March 6th | 1 Hours | Weekly Meeting
 March 7th | 3 Hours | Client Feedback
 March 7th | 3 Hours | Finishing Presentation
 
