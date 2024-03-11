@@ -27,6 +27,10 @@ February 29th | 1 hour | Code Review + Profile page development
 March 5th | 2 hours | Code Review + Browse page development
 March 6th | 1 hour | Job Confirmation page
 
+### Milestone 3
+Date | Time Spent | Task
+--- | --- | --- |
+
 ## Daniel
 
 ### Milestone 1
@@ -59,6 +63,10 @@ March 6th | 1 Hours | Weekly Meeting
 March 7th | 3 Hours | Client Feedback
 March 7th | 3 Hours | Finishing Presentation
 
+### Milestone 3
+Date | Time Spent | Task
+--- | --- | --- |
+
 ## James
 
 ### Milestone 1
@@ -87,6 +95,10 @@ Mar 4th | 7 hours | Full UI Overhaul
 Mar 4th | 3 hours | UI Polishing, Implementing features
 Mar 6th | 1 hours | Team Meeting
 Mar 6th | 3.5 hours | Fixing bugs for demo, doing code review, fixing merge conflicts
+
+### Milestone 3
+Date | Time Spent | Task
+--- | --- | --- |
 
 ## Dylan
 
@@ -120,6 +132,10 @@ March 6 | 5 hours | Debugging and more debugging, then linking search result to 
 March 7 | 1 hour | Practice demo and debugging with James for Milestone 2
 March 8 | 1 hour | Practice demo run through
 
+### Milestone 3
+Date | Time Spent | Task
+--- | --- | --- |
+
 ## Matt
 
 ### Milestone 1
@@ -150,6 +166,10 @@ March 4 | 3 Hours | Create model snapshot for job card
 March 5 | 1 Hour | Update live site
 March 5 | 2 Hours | Create model snapshot for job card
 
+### Milestone 3
+Date | Time Spent | Task
+--- | --- | --- |
+
 ## Joey
 
 ### Milestone 1
@@ -164,5 +184,9 @@ Feb 7 | 1 Hours | Planning and Progress Meeting
 February 12th | 4 hours | Learn tech stack + progress on print job page + github
 
 ### Milestone 2
+Date | Time Spent | Task
+--- | --- | --- |
+
+### Milestone 3
 Date | Time Spent | Task
 --- | --- | --- |
