@@ -30,6 +30,8 @@ March 6th | 1 hour | Job Confirmation page
 ### Milestone 3
 Date | Time Spent | Task
 --- | --- | --- |
+March 11th | 2 hours | Move colors to backend
+March 12th | 1.5 hours | Fix file upload bugs
 
 ## Daniel
 
