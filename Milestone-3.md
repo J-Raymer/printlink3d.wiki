@@ -14,6 +14,8 @@ Customer waits for a bid until they are comfortable accepting
 
 #### Thumbnails
 
+#### Ability to cancel jobs
+
 Grab thumbnail from 3D render
 
 #### File upload + download
