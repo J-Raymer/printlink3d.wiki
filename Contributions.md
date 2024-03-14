@@ -137,6 +137,7 @@ March 8 | 1 hour | Practice demo run through
 ### Milestone 3
 Date | Time Spent | Task
 --- | --- | --- |
+Mrch 13 | 1 hour | Weekly group meeting
 
 ## Matt
 
