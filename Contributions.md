@@ -33,6 +33,7 @@ Date | Time Spent | Task
 March 11th | 2 hours | Move colors to backend
 March 12th | 1.5 hours | Fix file upload bugs
 March 19th | 2.5 hours | File upload button and code review
+March 21st | 2.5 hours | Mockups 
 
 ## Daniel
 
