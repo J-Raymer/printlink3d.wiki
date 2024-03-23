@@ -133,7 +133,7 @@ March 3 | 2 hours | Started implementing map API and troubleshooting .env hidden
 March 4 | 2 hours | Implemented a map into the page and placed a marker
 March 5 | 2.5 hours | Researching and implementing an autocompleting search bar
 March 6 | 1 hour | Weekly Meeting discussing last changes before milestone 2
-March 6 | 5 hours | Debugging and more debugging, then linking search result to map changes, then adding a field for entering the radius of travel
+March 6 | 5 hours | Debugging and more debugging, then linking search results to map changes, then adding a field for entering the radius of travel
 March 7 | 1 hour | Practice demo and debugging with James for Milestone 2
 March 8 | 1 hour | Practice demo run through
 
@@ -141,6 +141,7 @@ March 8 | 1 hour | Practice demo run through
 Date | Time Spent | Task
 --- | --- | --- |
 Mrch 13 | 1 hour | Weekly group meeting
+March 23 | 2 hours | Brand Color research
 
 ## Matt
 
