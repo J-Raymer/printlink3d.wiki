@@ -104,6 +104,7 @@ Mar 6th | 3.5 hours | Fixing bugs for demo, doing code review, fixing merge conf
 
 ### Milestone 3
 Date | Time Spent | Task
+--- | --- | --- |
 Mar 17th-18th | 2 hours | Redesign the homepage and job confirmation page
 Mar 20th-25th | 4 hours | Full homepage remake
 Mar 26th-27th | 1 hours | Code review and merging
