@@ -146,6 +146,7 @@ Date | Time Spent | Task
 --- | --- | --- |
 Mrch 13 | 1 hour | Weekly group meeting
 March 23 | 2 hours | Brand Color research
+March 27 | 1 hour | Weekly group meeting
 
 ## Matt
 
