@@ -36,6 +36,7 @@ March 19th | 2.5 hours | File upload button and code review
 March 21st | 2.5 hours | Mockups
 March 22nd | 2 hours | Chat names feature
 March 23rd | 2 hours | Job Name feature
+March 26/27th | 3 hours | Review system
 
 ## Daniel
 
