@@ -149,6 +149,7 @@ Mrch 13 | 1 hour | Weekly group meeting
 March 23 | 2 hours | Brand Color research
 March 27 | 1 hour | Weekly group meeting
 March 27 | 3 hours | Fixed Google Maps double-loading bug, got circles of selected radius to show up (but they stack cuz they don't delete themselves)
+March 28 | 5 hours | Tried to debug the multiple circles for a while, then decided to just get on with placing the maps and search bars into the configure and browse pages as the stacked circles are inconsequential when we can just only use 1 for the demo. Had to reorganize the configure page a bit
 
 ## Matt
 
