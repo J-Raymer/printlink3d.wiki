@@ -147,6 +147,7 @@ Date | Time Spent | Task
 Mrch 13 | 1 hour | Weekly group meeting
 March 23 | 2 hours | Brand Color research
 March 27 | 1 hour | Weekly group meeting
+March 27 | 3 hours | Fixed Google Maps double-loading bug, got circles of selected radius to show up (but they stack cuz they don't delete themselves)
 
 ## Matt
 
