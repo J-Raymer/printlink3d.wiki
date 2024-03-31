@@ -37,6 +37,7 @@ March 21st | 2.5 hours | Mockups
 March 22nd | 2 hours | Chat names feature
 March 23rd | 2 hours | Job Name feature
 March 26/27th | 3 hours | Review system
+March 30th | 2 hours | Google Maps code review and bug fixing
 
 ## Daniel
 
