@@ -39,6 +39,7 @@ March 23rd | 2 hours | Job Name feature
 March 26/27th | 3 hours | Review system
 March 30th | 2 hours | Google Maps code review and bug fixing
 April 1st | 1.5 hours | Code reviews and debugging
+April 2nd | 2 hours | Code review, user rating system update
 
 ## Daniel
 
