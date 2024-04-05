@@ -195,6 +195,17 @@ March 5 | 2 Hours | Create model snapshot for job card
 ### Milestone 3
 Date | Time Spent | Task
 --- | --- | --- |
+March 17 | 3 Hours | Add thumbnails to jobs
+March 20 | 1 Hour | PR review
+March 22 | 1 Hour | Thumbnail followup work
+March 29 | 3 Hours | Add bidding functionality
+March 30 | 6 Hours | Add bidding functionality
+March 31 | 2 Hours | Add bidding functionality
+March 31 | 2 Hours | PR review
+April 1 | 2 Hours | Fix bid stats
+April 2 | 6 Hours | Add tabs for jobs/orders page & Fix data upload timing & Adding display names
+April 3 | 1 Hour | Fix early review prompt
+April 4 | 1 Hour | Team meeting
 
 ## Joey
 
