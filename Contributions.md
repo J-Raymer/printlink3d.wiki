@@ -112,6 +112,11 @@ Date | Time Spent | Task
 Mar 17th-18th | 2 hours | Redesign the homepage and job confirmation page
 Mar 20th-25th | 4 hours | Full homepage remake
 Mar 26th-27th | 1 hours | Code review and merging
+Mar 28th-Apr 2nd | 7 hours | Updated bidding page and integrated reviews
+Mar Apr 2nd | 2 hours | Fixing various UI bugs and improving UX
+Mar 28th - Apr 3rd | 2 hours | Code review and merging
+Apr 4th | 1 hours | Team meeting
+Apr 5th | 2 hours | Practicing final presentation and demo
 
 ## Dylan
 
