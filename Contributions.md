@@ -161,6 +161,9 @@ March 28 | 5 hours | Tried to debug the multiple circles for a while, then decid
 March 28 | 1 hour | changing up colors on website, color coding buttons on home page, fixing PR mistakes
 March 30+31 | 2 hours | Got the browse page filters with the new maps integration up
 April 1 | 1 hour | debugging commits and designing with team
+April 3 | 1 hour | Weekly group meeting
+April 4 | 1 hour | Practice presentation and write script
+April 5 | 1.5 hour | Practicing presentation with the group before milestone 3
 
 ## Matt
 
