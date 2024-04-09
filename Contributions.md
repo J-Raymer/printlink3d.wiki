@@ -116,6 +116,7 @@ Mar 28th-Apr 2nd | 7 hours | Updated bidding page and integrated reviews
 Mar Apr 2nd | 2 hours | Fixing various UI bugs and improving UX
 Mar 28th - Apr 3rd | 2 hours | Code review and merging
 Apr 4th | 1 hours | Team meeting
+Apr 4th | 3 hours | Fixing some last minute UI bugs
 Apr 5th | 2 hours | Practicing final presentation and demo
 
 ## Dylan
