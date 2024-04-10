@@ -76,7 +76,16 @@ March 7th | 3 Hours | Finishing Presentation
 ### Milestone 3
 Date | Time Spent | Task
 --- | --- | --- |
-
+March 13 | 1 hour | Weekly group meeting
+March 23 | 4 hours | Market Research
+March 24 | 5 hours | Creating Presentation
+March 27 | 1 hour | Weekly group meeting
+March 29 | 2 hours | Redesigning Presentation
+April 3 | 1 hour | Weekly group meeting
+April 3 | 3 hours | Gathering User Feedback
+April 4 | 3 hours | Gathering User Feedback
+April 4 | 1 hour | Practice presentation and write script
+April 5 | 1.5 hour | Practicing presentation with the group before milestone 3
 ## James
 
 ### Milestone 1
