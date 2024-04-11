@@ -119,14 +119,16 @@ Mar 6th | 3.5 hours | Fixing bugs for demo, doing code review, fixing merge conf
 Date | Time Spent | Task
 --- | --- | --- |
 Mar 17th-18th | 2 hours | Redesign the homepage and job confirmation page
-Mar 20th-25th | 4 hours | Full homepage remake
+Mar 20th-25th | 5 hours | Full homepage remake
 Mar 26th-27th | 1 hours | Code review and merging
-Mar 28th-Apr 2nd | 7 hours | Updated bidding page and integrated reviews
-Mar Apr 2nd | 2 hours | Fixing various UI bugs and improving UX
+Mar 28th-Apr 2nd | 10 hours | Updated bidding page and integrated reviews
+Mar Apr 2nd | 3 hours | Fixing various UI bugs and improving UX
 Mar 28th - Apr 3rd | 2 hours | Code review and merging
 Apr 4th | 1 hours | Team meeting
 Apr 4th | 3 hours | Fixing some last minute UI bugs
 Apr 5th | 2 hours | Practicing final presentation and demo
+Apr 11th | 2 hours | Recording and Editing the demo video
+Apr 11th | 1 hours | Updating Wiki Pages
 
 ## Dylan
 
