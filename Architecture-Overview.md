@@ -1,14 +1,14 @@
-Design and Prototyping:
+## Design and Prototyping:
 - Figma Online Design Tool
 
-Front End:
+## Front End:
 - React Single Page Application
 - Tailwind CSS for styles and responsive design
 - Three JS for rendering STL files
 
-Back End:
+## Back End:
 - Firebase Data Store
 - Firebase Authentication
 
-Hosting:
+## Hosting:
 - Github pages
