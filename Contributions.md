@@ -236,7 +236,13 @@ February 12th | 4 hours | Learn tech stack + progress on print job page + github
 ### Milestone 2
 Date | Time Spent | Task
 --- | --- | --- |
+Feb 18 | 5 Hours | React + Firebase + login
+Feb 28 | 1 Hour | Meeting
+March 4 | 5 Hours | Auth
+March 6| 2.5 Hours | Hosting
+Feb 16 - March 8 | ~10 Hours | PR reviews + merge, gh pages, github, security 
 
 ### Milestone 3
 Date | Time Spent | Task
 --- | --- | --- |
+March 8 - April 11 | ~ 30 Hours | PR review + fixes + merge, Deployment, Change file structure, change routing, Update readme, firebase + GitHub, meetings.
