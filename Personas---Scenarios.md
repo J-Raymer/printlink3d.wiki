@@ -6,7 +6,7 @@
 ![Spare-Time Monetization - MVP](https://github.com/J-Raymer/printlink3d/assets/119265562/c704de7d-c104-4db1-8934-3f5f76cb9592)
 
   
-  
+### Alice:
 ![Alice](https://github.com/J-Raymer/printlink3d/assets/119265562/736e0009-ba53-4de1-a808-86498d6f644c)  
   
   
