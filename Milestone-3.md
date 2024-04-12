@@ -27,7 +27,7 @@ Everyone should do some sketches for these new features and have them in to Jasp
 
 ## Meeting March 27, 2024
 
-Vote on the colors please
-Try having the nav bar fixed so it follows the user when they scroll down the home page
-Payment systems: printers pay for access to job board. We could also have a tier system where printers pay for a certain amount of bids. Example, cheapest tier allows for 3 bids a week, whereas highest tier allows for unlimited bids.
-Customers will be prompted to rate the printer on the orders page before the order is move to completed.
+* Vote on the colors please
+* Try having the nav bar fixed so it follows the user when they scroll down the home page
+* Payment systems: printers pay for access to job board. We could also have a tier system where printers pay for a certain amount of bids. Example, cheapest tier allows for 3 bids a week, whereas highest tier allows for unlimited bids.
+* Customers will be prompted to rate the printer on the orders page before the order is move to completed.
