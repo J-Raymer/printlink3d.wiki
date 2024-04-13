@@ -129,6 +129,7 @@ Apr 4th | 3 hours | Fixing some last minute UI bugs
 Apr 5th | 2 hours | Practicing final presentation and demo
 Apr 11th | 3 hours | Recording and Editing the demo video
 Apr 11th | 1 hours | Updating Wiki Pages
+Apr 11th | 2 hours | Finishing the submission
 
 ## Dylan
 
