@@ -17,7 +17,36 @@
 I started 3D printing as a hobby and just made files i found online for fun. Eventually I started getting requests from friends and family to design products so I learned CAD programs. It sort of escalated from there and word of mouth around the community helped kick start my business.
 ... I have tinkered with the idea of making an Etsy shop, but the market is very flooded, and the capacity needed to produce toys/trinkets at that scale is pretty difficult to achieve.
 
-## Application Level Feedback
+# Application Level Feedback
+
+## First Round of Feedback
+Organized by page. We used this feedback to iterate on version two shown in our second round of feedback with different users.
+
+### Homepage
+- Place instruction side by side
+- Text on image is not clear
+- Remove the abrupt transition between image and white background
+- Add more instructions
+- Purple buttons to bright
+
+### Order Page
+- Material Info boxes are cluttered
+- Give Job a custom name
+- Match the STL demo to the users selected colour
+- Let Customer view the capabilities of printer in the area
+- Add functionality to the Upload and Configure sidebar
+
+### View Jobs Page
+Allow preview of STL on Confirm page
+Selecting a job should immediately move user to Confirm page
+
+### My Jobs/Order
+- Add prompt feature to chat
+- Remove Whitespace
+- Add image upload feature to chat
+
+
+## Second Round of Feedback
 Organized by actions
 
 ### A customer wants to place an order
